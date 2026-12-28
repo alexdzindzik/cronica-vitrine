@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Crônica das Terras Intermédias</title>
+<meta name="claude:search" content="Curta animado de 79 segundos em português sobre a história das Terras Intermédias, de Elden Ring, com silhuetas em estilo anime de fantasia sombria, narração, legendas e trilha. Abaixo do player ficam o roteiro em 10 cenas, os prompts em inglês para geradores de vídeo por IA e a direção de som, com botões de copiar. Também serve como storyboard ou kit de produção.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Cormorant+Garamond:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--gold:#e2ae4c;--ink:#17100a;--night:#0b0910;--blood:#7a0f1d;--pale:#fff0cc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gold);color:var(--ink);font:17px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+.w{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+button,.lk{font:700 16px/1 "Alegreya Sans",system-ui,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:4px;cursor:pointer;background:var(--ink);color:var(--pale)}
+button:hover,.lk:hover{background:var(--blood)}.lk{display:inline-flex;align-items:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--blood);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#stage{background:var(--night);color:var(--pale)}
+#box{position:relative;margin:auto;width:min(100%,calc(78vh*16/9));aspect-ratio:16/9;background:#000;overflow:hidden}
+#box:fullscreen{width:100vw;height:100vh;aspect-ratio:auto;display:grid;place-items:center}
+#box:fullscreen canvas{width:min(100vw,calc(100vh*16/9));height:auto}
+canvas{display:block;width:100%}
+#big{position:absolute;inset:0;margin:auto;width:auto;height:64px;max-width:max-content;padding:0 30px;font-size:20px;background:var(--gold);color:var(--ink);box-shadow:0 0 60px #e2ae4c88}
+#big:hover{background:var(--pale)}#big[hidden]{display:none}
+#bar{display:flex;gap:8px;align-items:center;padding-block:10px}
+#bar button{background:#2a2230;color:var(--pale)}#bar button:hover{background:var(--blood)}#bar button[aria-pressed=false]{opacity:.55}
+#bar :focus-visible,#tl :focus-visible{outline-color:var(--gold)}
+#clock{font-variant-numeric:tabular-nums;margin-right:auto;white-space:nowrap}
+#tl{display:flex;gap:3px;padding-top:10px}
+#tl button{padding:0;min-height:28px;height:28px;background:none;display:grid;align-items:center;border-radius:0}
+#tl i{display:block;height:8px;background:#3b3042;position:relative;overflow:hidden}#tl b{position:absolute;inset:0;background:var(--gold);transform-origin:0 0;transform:scaleX(0)}
+#tl button:hover i{background:#6b5870}
+#intro{padding-block:clamp(26px,4vw,52px) 14px}
+#intro h1{font-size:clamp(32px,5vw,52px);font-weight:900}
+#intro p{max-width:62ch;margin:14px 0 20px;font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:560px){#bar{flex-wrap:wrap}#bar button{padding:0 12px}#clock{width:100%;order:-1}}
+</style>
+<section id="stage" aria-label="Animação">
+<div id="box"><canvas id="cv" width="1600" height="900" role="img" aria-label="Curta animado com silhuetas sobre a história das Terras Intermédias"></canvas><button id="big" disabled>Carregando…</button></div>
+<div class="w"><div id="tl"></div>
+<div id="bar"><span id="clock">0:00 / 1:19</span><button id="play">Tocar</button><button id="cc" aria-pressed="true">Legendas</button><button id="mute" aria-pressed="true">Som</button><button id="fs">Tela cheia</button></div></div>
+</section>
+<section id="intro" class="w"><h1>Crônica das Terras Intermédias</h1>
+<p>Um curta de 79 segundos em 10 cenas. Aqui embaixo está o material para refazê-lo em qualquer gerador de vídeo: narração, prompts em inglês e direção de som.</p>
+<div class="acts"><a class="lk" href="index.html">Voltar para a vitrine</a><button data-all="n">Copiar narração</button><button data-all="p">Copiar todos os prompts</button><button data-all="s">Copiar direção de som</button></div></section>
+<style>
+.sc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(18px,3vw,44px);padding-block:clamp(26px,3.4vw,46px);border-top:2px solid var(--ink)}
+.sc canvas{border-radius:3px}
+.sc h2{font-size:clamp(24px,3vw,34px);margin-bottom:4px}
+.meta{margin:0 0 14px;font-weight:500}.meta a{color:var(--blood);font-weight:700}
+.nar{font:700 clamp(23px,2.3vw,29px)/1.25 "Cormorant Garamond",Georgia,serif;margin:0 0 20px;text-wrap:pretty}
+.pr{background:var(--ink);color:#f6e7c6;border-radius:4px;padding:16px 18px 18px;margin-bottom:18px}
+.pr header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.pr button{background:var(--gold);color:var(--ink)}.pr button:hover{background:var(--pale)}
+.pr p{margin:0;font-size:16px;line-height:1.5}
+h3{font:700 17px/1.3 "Alegreya Sans",system-ui,sans-serif}
+.snd dl{margin:6px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px}.snd dt{font-weight:700;color:var(--blood)}.snd dd{margin:0}
+.th button{margin-top:10px}
+@media(max-width:760px){.sc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.snd dl{grid-template-columns:1fr}.snd dd{margin-bottom:6px}}
+</style>
+<main id="list" class="w"></main>
+<style>
+#tips{background:var(--blood);color:var(--pale);padding-block:clamp(30px,4vw,60px)}
+#tips .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+#tips h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:22px}#tips h3{font-size:20px;color:#ffd98a}#tips p{margin:6px 0 0}
+#tips button{margin-top:12px;background:var(--gold);color:var(--ink)}#tips button:hover{background:var(--pale)}
+#ft{background:var(--night);color:#d9cbae;padding-block:22px;font-size:15px}#ft p{margin:0}#ft a{color:var(--gold)}
+@media(max-width:800px){#tips .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="tips"><div class="w"><h2>Para manter as 10 cenas com a mesma cara</h2><div class="g">
+<div><h3>Personagens iguais entre cenas</h3><p>Gere primeiro uma imagem parada da rainha e outra do viajante encapuzado. Use as duas como referência nas cenas em que eles aparecem.</p></div>
+<div><h3>Prompt negativo</h3><p id="neg" lang="en"></p><button id="cneg">Copiar</button></div>
+<div><h3>Mixagem</h3><p>Trilha em ré menor. Baixe a música entre 8 e 12 dB sob a voz e deixe meio segundo de silêncio antes da martelada e antes de “Os dois caíram”.</p></div>
+</div></div></section>
+<footer id="ft"><div class="w"><p>Resumo de fã, não oficial, baseado em <a href="https://www.youtube.com/watch?v=-iwOZjtxqbg">Elden Ring’s Entire Story… as an Anime</a>, do canal Lore Sakuga. Desenhos e trilha originais, voz sintética. Elden Ring pertence à FromSoftware e à Bandai Namco.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),META={"dragon":[-19,-15,612,340],"crisol":[0,306,2140,688],"thorns":[0,178,947,504],"ctree":[4,-40,1204,871],"cbloom":[4,-28,1244,940],"tree":[-50,-114,1477,993],"bloom":[-50,-104,1519,1067],"dtree":[-94,-92,1337,949],"bare":[-94,-92,1337,949],"roots":[-84,18,1345,1067],"rootb":[-84,18,1345,1067],"ring":[0,0,798,798],"moon":[0,0,799,799],"sea":[0,375,2140,550],"rot":[-4,-5,1293,1292],"half":[0,138,208,577],"hammer":[0,-18,330,655],"hill":[0,503,2140,294],"far":[0,428,2140,444],"hunted":[0,289,86,218],"hunters":[10,128,1996,613],"queen":[0,166,196,499],"town":[0,240,2140,819],"beast":[0,85,1406,1130],"blade":[0,-31,192,622],"radwalk":[0,164,208,527],"marika":[0,138,208,577],"ranni":[5,274,920,751],"knives":[4,-526,1715,249],"corpse":[0,306,794,132],"smith":[-326,121,387,666],"mal":[-84,151,559,336],"radn":[151,18,590,613],"whill":[0,481,2140,338],"boat":[-134,184,492,364],"tarn":[43,278,212,345],"miq":[0,-48,268,305],"crowd":[-18,410,1869,325],"last":[0,391,2140,518],"ships":[20,116,1629,251],"s_gold":[0,0,2140,1300],"s_dusk":[0,0,2140,1300],"s_blood":[0,0,2140,1300],"s_moon":[0,0,2140,1300],"s_dark":[0,0,2140,1300],"s_ash":[0,0,2140,1300],"s_fire":[0,0,2140,1300],"s_shade":[0,0,2140,1300],"s_sea":[0,0,2140,1300],"s_crisol":[0,0,2140,1300],"flame":[0,0,0,0]},LINES=[[0,0.9,5.03,"Antes da rainha, havia o Crisol: toda a vida misturada numa só força."],[0,5.28,9.36,"Chifres e asas eram bênçãos, e dragões reinavam na tempestade."],[1,10.26,12.59,"De um povo massacrado nasceu Marika."],[1,12.89,18.2,"Ela tomou o Anel Prístino, virou deusa e ergueu a Térvore sobre o coração do mundo antigo."],[2,19.1,21.39,"Então arrancou do Anel a Runa da Morte."],[2,21.79,23.66,"E ninguém mais pôde morrer."],[3,24.66,28.59,"Exilou o primeiro marido. O segundo, Radagon, guardava um segredo:"],[3,29.04,30.64,"ele era a própria Marika."],[4,31.74,35.03,"Mas, numa noite de facas negras, a morte foi roubada."],[4,35.33,38.97,"O príncipe Godwyn perdeu a alma, e seu corpo continuou vivo."],[5,39.87,43.09,"Marika ergueu o martelo e partiu o Anel. Foi a Ruptura."],[5,43.89,47.36,"Seus filhos foram à guerra pelos pedaços, e ninguém venceu."],[6,48.26,52.02,"Do outro lado do mar, a graça voltou aos olhos dos exilados."],[6,52.32,54.14,"Um Maculado ouviu o chamado."],[7,55.04,57.22,"Os espinhos da árvore não se abriram."],[7,57.52,61.03,"Então ele acendeu a chama proibida, e a luz do mundo queimou."],[8,62.13,67.78,"Na Terra das Sombras, Miquella trouxe Radahn de volta, para reinar sobre um mundo de amor sem escolha."],[8,68.13,69.41,"Os dois caíram."],[9,70.41,72.83,"Restam cinzas, um trono vazio e você."],[9,73.23,74.89,"Que mundo vai nascer agora?"]],END=79.1;
+// ---------- roteiro
+const STYLE='Dark fantasy anime, sakuga-quality hand-drawn animation, bold ink linework, painterly backgrounds, black and burnished gold palette, dramatic rim light, volumetric haze, drifting golden particles, film grain, 16:9, 24 fps.';
+const NEG='photorealistic, 3D render, plastic skin, bright flat lighting, chibi, extra limbs, deformed hands, morphing faces, text, subtitles, logo, watermark, modern objects, jittery motion';
+const SC=[
+{n:'O Crisol',at:0,o:'1:03',s:63,p:'A colossal primordial tree burning with red-gold light at the center of a storm. Horned and winged warriors stand in silhouette at its roots, heads raised in reverence. Two ancient dragons cross the lightning-torn sky above the canopy. Extreme wide low-angle shot; slow crane up from the warriors to the crown of the tree as lightning flashes. Ember reds and molten gold against charcoal clouds.',
+ m:'Coro masculino grave e trompas longas, quase sem melodia.',f:'Trovão distante, bater de asas pesado, rugido abafado.',x:'Começa no preto, com um tambor grave a cada relâmpago.'},
+{n:'A ascensão de Marika',at:9.8,o:'3:36',s:216,p:'A lone hooded young woman stands surrounded by towering horned hunters under a blood-red sky. A golden star falls and the world turns to light: she now wears a thorned crown and lifts a radiant ring above her head. Behind her, a gigantic golden tree erupts from the earth and spreads over a walled city. Medium shot, then fast pull-back to an epic wide. Backlit silhouette, blazing god rays, golden leaves falling.',
+ m:'Violoncelo solo, que cresce para cordas cheias e coro feminino.',f:'Zunido da estrela caindo, sino grave, galhos estalando ao crescer.',x:'Clarão dourado no corte entre a vila e a coroa.'},
+{n:'A Runa da Morte',at:18.65,o:'5:54',s:354,p:'A crimson shard is torn out of a golden ring floating in darkness; the light flickers as it comes loose. It becomes a black blade that plunges into stone. Behind it, two red eyes open in the shadow of an enormous wolf-like beast. Slow push-in on the blade, shallow focus, single red light source, ash suspended in still air. Oppressive silence, near-black frame with crimson and dull gold accents.',
+ m:'Quase nada: um contrabaixo sustentado e um coro sussurrado.',f:'Metal rasgando, lâmina cravando na pedra, respiração da fera.',x:'Tudo se cala por meio segundo antes de “ninguém mais pôde morrer”.'},
+{n:'O segredo de Radagon',at:24.2,o:'8:56',s:536,p:'A fleet of black-sailed ships leaves a golden shore, the great tree shrinking on the horizon. Match cut to a throne of light: a red-haired champion and a crowned golden queen walk toward each other in profile. They overlap and fuse into one figure, split down the middle, half crimson and half gold. Lateral tracking shot, then locked symmetrical frame. Radiant halo behind them, sharp rim light, slow drifting sparks.',
+ m:'Harpa e oboé em eco: os dois temas tocam juntos e viram um só.',f:'Mar e cordame, passos em pedra, nota de cristal na fusão.',x:'A onda do mar vira o brilho do halo.'},
+{n:'A Noite das Facas Negras',at:31.25,o:'11:03',s:663,p:'A hooded witch stands on a tower before an immense pale moon, raising a shard of red light. Dozens of black daggers fall through the night like rain. Cut to a golden prince lying on a stone slab as his light goes out; crimson veins spread from his body into the giant roots overhead. Slow dolly in on the moon, whip-tilt down with the blades, then a creeping crane up the roots. Cold moonlight against infected red.',
+ m:'Violinos em trêmulo agudo, batida de coração no grave.',f:'Assobio das facas, um corte seco, raízes rangendo.',x:'Acompanhe a queda das facas até o corte; a música some com a luz.'},
+{n:'A Ruptura',at:39.4,o:'12:18',s:738,p:'A crowned queen swings a massive stone hammer into a giant golden ring. On impact the frame freezes for two beats, then it explodes into burning shards that streak across the sky. Cut to two warriors dueling on a hill, a slender swordswoman and a towering general; a colossal scarlet flower of rot blooms behind them and swallows the land. Heavy impact frames, camera shake, speed lines, smash cut to a wide silhouette shot.',
+ m:'Orquestra inteira: percussão, metais e coro em fortíssimo.',f:'Martelada, vidro e bronze estilhaçando, espadas, sopro da explosão.',x:'Silêncio curto antes do golpe, depois todo o peso da orquestra.'},
+{n:'O chamado do Maculado',at:47.8,o:'14:29',s:869,p:'A small black-sailed boat crosses a still, dark sea at dusk. A hooded exile stands at the bow holding a sword; two points of golden light ignite in the shadow of the hood. Far ahead, an enormous glowing tree rises over the horizon, its reflection stretching across the water. Slow tracking shot from behind, gliding past the sail to reveal the tree. Quiet, melancholic, misty, warm gold on deep blue-black.',
+ m:'Trompa solo com o tema da rainha, agora mais lento e humano.',f:'Água no casco, vento na vela, brilho agudo quando os olhos acendem.',x:'Sai do estrondo da guerra para o som do mar, em fusão longa.'},
+{n:'A queima da Térvore',at:54.6,o:'15:38',s:938,p:'A hooded warrior stands before a colossal golden tree sealed by a wall of black thorns. A forbidden flame rises from the ground; golden leaves ignite from the outer branches inward until only a charred skeleton remains against a burning sky. Low-angle hero shot from behind the warrior, slow push-in, then a wide pull-back as embers fill the frame. Fluid hand-drawn fire, heat distortion, orange and black.',
+ m:'Coro em latim inventado sobre cordas ascendentes, trágico e grandioso.',f:'Ignição grave, labaredas, troncos partindo, chuva de brasas.',x:'As brasas cobrem o quadro e viram as partículas da próxima cena.'},
+{n:'A Terra das Sombras',at:61.6,o:'18:19',s:1099,p:'Beyond torn veils, a withered dark tree stands over a violet wasteland. A serene, long-haired demigod of pale light floats with open arms above a kneeling crowd, golden threads tying him to every heart. The silhouette of a giant warrior looms behind him. A single sword stroke of white light crosses the frame; every thread snaps and falls. Slow symmetrical push-in, sudden diagonal slash, long hold on falling threads.',
+ m:'Coro infantil e celesta, bonito demais para ser confiável.',f:'Tecido se abrindo, fios vibrando, um golpe limpo de espada.',x:'O golpe corta a música no meio da nota.'},
+{n:'As cinzas',at:69.9,o:'20:12',s:1212,p:'Dawn over a field of ash. The hooded wanderer stands alone, back to camera, beneath the burnt skeleton of the great tree. Pale sunrise glows behind the trunk and a few golden sparks rise from the ground at his feet. Static wide shot, then a very slow pull-back until he is a tiny figure in the frame. Minimal motion, soft grey and faded gold, melancholic and open-ended.',
+ m:'Piano ou harpa sozinhos; termina em acorde maior, sem resolver tudo.',f:'Vento, cinza caindo, um sino único no final.',x:'Deixe a última nota soar inteira sobre o preto.'}];
+SC.forEach((s,i)=>{s.to=SC[i+1]?.at??END;s.nar=LINES.filter(l=>l[0]===i).map(l=>l[3]).join(' ')});
+const full=s=>s.p+' '+STYLE,clk=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+$('list').innerHTML=SC.map((s,i)=>`<article class="sc" id="cena-${i+1}"><div class="th"><canvas width="640" height="360" role="img" aria-label="Quadro da cena ${s.n}"></canvas><button data-go="${i}">Ver esta cena</button></div><div><h2>${s.n}</h2><p class="meta">${clk(Math.round(s.at))} a ${clk(Math.round(s.to))}, ${Math.round(s.to-s.at)} segundos. No vídeo original: <a href="https://www.youtube.com/watch?v=-iwOZjtxqbg&t=${s.s}s">${s.o}</a></p><p class="nar">${s.nar}</p><div class="pr"><header><h3>Prompt visual</h3><button data-p="${i}">Copiar</button></header><p lang="en">${full(s)}</p></div><div class="snd"><h3>Direção de som</h3><dl><dt>Trilha</dt><dd>${s.m}</dd><dt>Efeitos</dt><dd>${s.f}</dd><dt>Transição</dt><dd>${s.x}</dd></dl></div></div></article>`).join('');
+$('neg').textContent=NEG;
+// link direto para uma cena, como assistir.html#cena-3
+if(/^#cena-\d+$/.test(location.hash))requestAnimationFrame(()=>document.querySelector(location.hash)?.scrollIntoView());
+const copy=async(b,t)=>{const o=b.dataset.o??=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiado'}catch{b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent=o,1600)};
+const ALL={n:()=>SC.map(s=>s.nar).join('\n\n'),p:()=>SC.map((s,i)=>`Scene ${i+1}\n${full(s)}`).join('\n\n')+'\n\nNegative prompt\n'+NEG,s:()=>SC.map((s,i)=>`Cena ${i+1}: ${s.n} (${clk(s.at)})\nTrilha: ${s.m}\nEfeitos: ${s.f}\nTransição: ${s.x}`).join('\n\n')};
+$('cneg').onclick=e=>copy(e.target,NEG);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.p)copy(b,full(SC[b.dataset.p]));if(b.dataset.all)copy(b,ALL[b.dataset.all]());if(b.dataset.go){seek(SC[b.dataset.go].at+.01);start();$('stage').scrollIntoView()}});
+// ---------- motor de desenho
+const cv=$('cv'),c=cv.getContext('2d',{alpha:false}),IMG={},calm=matchMedia('(prefers-reduced-motion:reduce)').matches,PI=Math.PI,sin=Math.sin,cos=Math.cos,exp=Math.exp,abs=Math.abs;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},out=(a,b,t)=>1-(1-cl((t-a)/(b-a)))**3,u=(a,b,t)=>cl((t-a)/(b-a));
+const h=(i,k=1)=>{const x=sin(i*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};
+// camada: mesma ancoragem para todas, com zoom em torno de (px,py)
+function put(n,o={}){const{x=0,y=0,s=1,a=1,r=0,px=960,py=540,add=0}=o,m=META[n];if(a<=.003)return;c.save();c.globalAlpha=a;if(add)c.globalCompositeOperation='lighter';c.translate(px+x,py+y);c.scale(s,s);if(r)c.rotate(r);c.drawImage(IMG[n],960-px+m[0]-m[2]/2,540-py+m[1]-m[3]/2,m[2],m[3]);c.restore()}
+// peça solta centrada em (x,y)
+function at(n,x,y,s=1,a=1,r=0,f=1){const m=META[n];if(a<=.003)return;c.save();c.globalAlpha=a;c.translate(x,y);c.rotate(r);c.scale(s*f,s);c.drawImage(IMG[n],m[0]-m[2]/2,m[1]-m[3]/2,m[2],m[3]);c.restore()}
+const GC={gold:'233,180,76',pale:'255,240,204',ember:'255,122,42',red:'214,32,47',blue:'143,184,255',vio:'141,116,201',ash:'216,200,184'},GS={};
+for(const k in GC){const g=document.createElement('canvas');g.width=g.height=128;const x=g.getContext('2d'),q=x.createRadialGradient(64,64,0,64,64,64);for(let i=0;i<=8;i++)q.addColorStop(i/8,`rgba(${GC[k]},${(1-(i/8)**2)**3})`);x.fillStyle=q;x.fillRect(0,0,128,128);GS[k]=g}
+function glow(x,y,r,k,a=1){if(a<=.004)return;c.save();c.globalCompositeOperation='lighter';while(a>0){c.globalAlpha=Math.min(1,a);c.drawImage(GS[k],x-r,y-r,r*2,r*2);a-=1}c.restore()}
+function parts(t,n,seed,k,[x0,y0,x1,y1],vx,vy,r0,r1,a=1,life=6){if(a<=.01)return;c.save();c.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const z=h(i,seed+4),p=h(i,seed+2),q=((t+p*life)%life)/life,ph=h(i,seed+3)*6.28,x=x0+(x1-x0)*h(i,seed)+vx*(.5+z)*q*life+20*sin(ph+t*1.3),y=y0+(y1-y0)*h(i,seed+1)+vy*(.5+z)*q*life,r=(r0+(r1-r0)*z)*2;c.globalAlpha=cl(a*sin(PI*q)*(.7+.3*sin(t*5+ph)));c.drawImage(GS[k],x-r,y-r,r*2,r*2)}c.restore()}
+function flame(x,y,w,H,t,a=1,sd=0,f=1){if(a<=.01||H<4)return;const i=Math.floor(t*15+sd*5)%16;glow(x,y-H*.35,Math.max(w,H)*.95,'ember',.35*a);c.save();c.globalAlpha=a;c.translate(x,y);c.scale(f,1);c.drawImage(IMG.flame,(i%8)*200,(i>>3)*340,200,340,-w/2,-H,w,H*1.09);c.restore()}
+const sky=(k,s=1,a=1)=>put('s_'+k,{s,a});
+function circ(x,y,r,f){c.save();c.beginPath();c.arc(x,y,Math.max(.1,r),0,7);c.clip();f();c.restore()}
+// anel em 22 cacos
+const SH=[...Array(22)].map((_,i)=>({a:i/22*6.283,b:(i+1)/22*6.283,v:.6+h(i,9)*.9,r:(h(i,8)-.5)*5}));
+function shards(x,y,s,q,al=1){for(const p of SH){const m=(p.a+p.b)/2,d=360*s*q*p.v*1.7;c.save();c.globalAlpha=al;c.translate(x+cos(m)*d,y+sin(m)*d+130*q*q);const ox=cos(m)*360*s,oy=sin(m)*360*s;c.translate(ox,oy);c.rotate(p.r*q);c.translate(-ox,-oy);c.beginPath();c.moveTo(0,0);c.lineTo(cos(p.a-.02)*520*s,sin(p.a-.02)*520*s);c.lineTo(cos(m+.05)*560*s,sin(m+.05)*560*s);c.lineTo(cos(p.b-.02)*520*s,sin(p.b-.02)*520*s);c.clip();c.drawImage(IMG.ring,-META.ring[2]/2*s,-META.ring[3]/2*s,META.ring[2]*s,META.ring[3]*s);c.restore()}}
+function crystal(x,y,s,a){c.save();c.globalAlpha=a;c.translate(x,y);c.scale(s,s);c.beginPath();c.moveTo(0,-140);c.lineTo(35,-30);c.lineTo(10,140);c.lineTo(-30,-20);c.closePath();c.fillStyle='#d81a2c';c.fill();c.beginPath();c.moveTo(0,-140);c.lineTo(-30,-20);c.lineTo(10,140);c.lineTo(-4,-20);c.closePath();c.fillStyle='#ff7f80';c.fill();c.restore()}
+function label(s,x,y,t,a,b){const v=ss(a,a+.5,t)*(1-ss(b-.4,b,t));if(v<=0)return;c.save();c.globalAlpha=v;c.font='700 30px Cinzel, Georgia, serif';c.letterSpacing='6px';c.textAlign='center';c.fillStyle='#fff0cc';c.shadowColor='#000';c.shadowBlur=14;c.fillText(s,x,y);c.restore()}
+const grow=(t,a,b,x,y,R,f)=>{const g=out(a,b,t);if(g>0)circ(x,y,R*g,f)};
+const shake=(q,k=14)=>calm||q<0?[0,0]:[k*exp(-q*5)*sin(q*90),k*exp(-q*5)*cos(q*77)];
+// ---------- cenas
+const HIT=41.75,CUT=68.15;
+const D=[
+t=>{const z=1.14-.1*u(0,9.8,t);sky('crisol',1.04);const l=[2.9,5.35,7.6].reduce((m,q)=>Math.max(m,t>q?exp(-(t-q)*7)*(.6+.4*sin(t*60)):0),0)*(calm?.3:1);glow(960,120,1500,'pale',.5*l);
+ grow(t,.1,3.6,960,900,1250,()=>{put('cbloom',{s:z,py:900,add:1,a:.9});put('ctree',{s:z,py:900})});glow(960,520,620,'ember',.28+.07*sin(t*2));
+ const f=t*7;for(const[a,b,y,s,d]of[[4.7,10.6,250,1.05,1],[5.6,11.4,130,.6,-1]]){const k=u(a,b,t);if(k>0&&k<1)at('dragon',d>0?-400+2700*k:2300-2700*k,y+30*sin(t*1.7+s*9),s*(1+.03*sin(f)),1,.08*sin(t*1.3),d)}
+ put('crisol',{s:1.12-.06*u(0,9.8,t),py:980,y:14});parts(t,60,1,'ember',[200,200,1720,1000],0,-120,2,5,ss(1,3,t))},
+t=>{if(t<12.75){const k=u(9.8,12.8,t);sky('blood',1.05);glow(960,800,260,'pale',.4);put('hunted',{s:1.05+.06*k,py:850});put('hunters',{s:1+.13*k,py:700});parts(t,40,4,'ember',[0,300,1920,1080],40,-160,2,5)}
+ else if(t<15.75){sky('dark',1.04);sky('gold',1.05,ss(13.9,15,t));const k=u(12.75,15,t)**2,x=960+620*(1-k),y=-60+400*k;if(k<1)for(let i=0;i<14;i++)glow(x+i*26*(1-k*.5),y-i*17,60-i*3.6,'gold',.6*(1-i/14));glow(960,340,1200,'pale',1.1*exp(-abs(t-15)*5));const v=out(15,15.5,t);at('ring',960,340,.42*v+.001,v,t*.12);put('hill',{y:30});put('queen',{y:22,py:950,s:1+.03*(t-12.75)});label('MARIKA',1240,700,t,13.3,15.9)}
+ else{sky('dusk',1.05);const z=.8+.02*(t-15.7);glow(960,420,900,'gold',.45*ss(15.8,17,t));grow(t,15.7,18.2,960,900,1150,()=>{put('bloom',{s:z,py:900,add:1});put('tree',{s:z,py:900})});const g=out(15.7,18.2,t);if(g<.98){c.save();c.globalCompositeOperation='lighter';c.strokeStyle=`rgba(255,226,150,${.5*(1-g)})`;c.lineWidth=26;c.beginPath();c.arc(960,900,1150*g,PI,0);c.stroke();c.restore()}put('far',{y:40,s:1.03});put('town',{y:30,s:1.05+.02*(t-15.7),py:1000});parts(t,60,8,'gold',[0,100,1920,1000],60,140,2,5)}},
+t=>{if(t<21.3){sky('dark',1.04);const q=t-20.9,[x,y]=shake(q);const k=ss(20.2,20.9,t);glow(960,480,700,'gold',.4*(1-k)+.1);if(q<0)at('ring',960+k*4*sin(t*70),480,.68,1,t*.1);else{shards(960+x,480+y,.68,q*.25);glow(960,480,900,'red',1.4*exp(-q*4))}glow(960,480,260,'red',.5+.5*k);crystal(960,480-90*ss(20.9,21.3,t),.9,ss(18.8,19.6,t));parts(t,40,5,'gold',[500,100,1420,900],0,-60,2,4)}
+ else{const q=t-21.62,[x,y]=shake(q,18);sky('blood',1.05,.75);const z=1+.035*(t-21.3);put('beast',{s:z,py:600,x,y});const e=ss(22.1,22.7,t)*(1-.9*Math.max(0,1-abs(t-23.4)*12));for(const d of[-120,120]){glow(960+d*z,395,85,'red',e*1.2);glow(960+d*z,395,22,'pale',e)}put('hill',{y:60});glow(960,620,430,'red',.5+.12*sin(t*3));put('blade',{y:-700*(1-u(21.3,21.62,t)**2)+25+y,x});glow(960,900,700,'pale',q>0?.8*exp(-q*7):0);parts(t,40,7,'red',[700,300,1220,1000],0,-200,2,5)}},
+t=>{if(t<26.5){sky('sea',1.04);const k=t-24.2;put('bloom',{s:.33,py:900,y:-258,add:1});put('tree',{s:.33,py:900,y:-258});put('sea',{s:1.04});put('ships',{x:-60*k,y:5*sin(t*1.4),s:1+.04*k,py:640});label('O EXÍLIO',960,190,t,24.5,26.6)}
+ else{const m=ss(28.2,29.45,t),q=t-29.4;sky('gold',1.05);sky('blood',1.05,.55*(1-m));glow(960,560,760,'gold',.45+(q>0?1.2*exp(-q*2.5):0));put('hill',{y:30});const o=520-440*ss(26.4,28.4,t)*.6-(520-264)*m,st=-abs(sin(t*6))*6*(1-m);if(m<1){put('radwalk',{x:-o,y:st,s:1.12,py:960});put('marika',{x:o,y:st,s:1.12,py:960})}else put('half',{s:1.12,py:960});parts(t,50,7,'gold',[500,100,1420,1000],0,-140,2,5,m);label('RADAGON',960-o,300,t,26.9,28.7);label('MARIKA',960+o,300,t,26.9,28.7);label('UM SÓ CORPO',960,250,t,29.6,31.3)}},
+t=>{if(t<35.15){sky('moon',1.05);const k=u(31.2,35,t);c.save();c.globalAlpha=.55;c.translate(960,430-10*k);const s=1.05+.1*k;c.scale(s,s);c.drawImage(IMG.moon,-450,-450,900,900);c.restore();glow(960,430,880,'blue',.3);put('ranni',{s:1.05+.06*k,py:800});const v=ss(32.3,33.3,t);glow(1055,390-30*v,230,'red',1.05*v);crystal(1055,385-30*v,.42,v);parts(t,34,6,'blue',[0,0,1920,1080],20,70,2,4,.6);
+  for(let i=0;i<3;i++){const y=-620+((t-33.4)*1500-i*420);if(t>33.4)put('knives',{x:(i-1)*70,y,s:1.15-i*.15,a:.95})}label('RANNI',600,560,t,31.7,33.8)}
+ else{const z=1.14-.024*(t-35.15);sky('dusk',1.05,1);put('roots',{s:z,py:870});const g=out(35.6,39.2,t)*1150;circ(960,870,g,()=>put('rootb',{s:z,py:870}));glow(960,840,560,'red',.6*ss(35.4,36.6,t)*(1+.12*sin(t*4)));glow(1230,800,240,'pale',1.0*(1-ss(35.2,36.3,t)));put('corpse',{s:z,py:870});parts(t,40,9,'red',[400,300,1520,900],0,-110,2,5,.8*ss(36,37,t));label('GODWYN',960,985-170-130,t,35.4,36.9)}},
+t=>{if(t<43.75){const q=t-HIT,[x,y]=shake(q,16);sky('gold',1.07);sky('blood',1.07,.75*ss(HIT,HIT+.4,t));put('hill',{y:50+y});const rx=1250+x,ry=480+y;if(q<0){glow(rx,ry,560,'gold',.45);at('ring',rx,ry,.78,1,t*.1)}put('smith',{x,y});const w=ss(39.6,41,t),st=u(41.45,HIT,t)**2,g=.15-.75*w+1.95*st-(q>0?.12*cl(q/1.2):0);at('hammer',812+x+sin(g)*265,430+y-cos(g)*265,1,1,g);if(q>=0){shards(rx,ry,.78,q*.55);glow(rx-250,ry,1500,'pale',(calm?.5:1.5)*exp(-q*5));glow(rx,ry,900,'gold',.8*exp(-q*1.2))}parts(t,60,3,'gold',[700,0,1800,1000],120,60,2,6,q>0?1:.3)}
+ else{const q=t-45.35,b=out(45.3,47.6,t),hit=44.7,k=u(43.75,44.6,t);sky('dusk',1.05);sky('blood',1.05,ss(45.4,46.4,t));put('far',{a:.8});if(q>0){at('rot',800,650,1.6*b+.02,.97,.25*b);glow(800,650,1200,'red',.8*exp(-q*1.3)+.12)}put('whill');const p=30*ss(44.8,45.8,t);put('mal',{x:-260+320*k-p,y:8});put('radn',{x:260-300*k+p,y:8});glow(960,540,480,'pale',1.3*Math.max(0,1-abs(t-hit)*4));const w=t-hit;if(w>0&&w<1.2)for(let i=0;i<34;i++){const a=h(i,3)*6.28,v=200+700*h(i,5);glow(960+cos(a)*v*w,540+sin(a)*v*w+300*w*w,9,'gold',1.3*exp(-w*3))}parts(t,90,6,'red',[0,0,1920,1080],120,90,2,7,ss(45.3,46.3,t));label('MALENIA',500,400,t,43.8,45.4);label('RADAHN',1430,330,t,43.8,45.4)}},
+t=>{const k=u(47.8,54.6,t),z=.5+.05*k;sky('sea',1.05);put('bloom',{s:z,py:900,y:-238,add:1});put('tree',{s:z,py:900,y:-240});put('sea',{s:1.05});const b=8*sin(t*1.4),s=1.18-.06*k,x=-230+150*k;put('boat',{s,py:900,y:b+25,x,r:.012*sin(t*1.1)});const X=960+25*s+x,Y=900-283*s+b+25,v=ss(50.4,51.2,t)*(.85+.15*sin(t*4));glow(X,Y+3,100,'gold',.9*v);glow(X-7,Y+2,10,'pale',1.7*v);glow(X+8,Y+2,10,'pale',1.7*v);parts(t,40,2,'gold',[0,200,1920,1000],-60,20,2,4,.7);label('O MACULADO',960,150,t,52.2,54.6)},
+t=>{const f=ss(57.4,58.6,t),z=1+.012*(t-54.6);sky('gold',1.05);sky('fire',1.05,f);for(const[i,d]of[[0,2],[4,2],[1,1],[3,1],[2,0]]){const k=ss(57.5+.3*d,59.2+.4*d,t);flame(420+i*270,985,470,(760+130*(2-d))*k,t,k**.5,i*2.1,i%2?-1:1)}
+ put('bare',{s:z,py:900,a:ss(57.4,58,t)});const g=1-ss(57.7,60.9,t);if(g>0)circ(960,560,1150*g,()=>{put('bloom',{s:z,py:900,add:1,a:1-f});put('tree',{s:z,py:900})});if(g>0&&g<1)for(let i=0;i<40;i++){const a=i/40*6.28+t*.3;glow(960+cos(a)*1150*g,560+sin(a)*1150*g,70+40*h(i,2),'ember',.35*Math.min(1,g*2.2)**2)}
+ put('thorns',{a:1-ss(58.6,60.2,t),s:1.04});put('hill',{y:40});put('tarn',{s:1.0+.012*(t-54.6),py:985});parts(t,120,8,'ember',[0,100,1920,1080],60,-330,2,6,f)},
+t=>{const q=t-CUT,on=1-ss(CUT,CUT+.4,t);sky('shade',1.05);put('dtree',{s:1.08,py:900,a:.9});glow(960,420,880,'pale',.16+.3*on*ss(62.6,64,t));put('radn',{s:1.75,py:850,x:-330,y:70,a:.5*ss(65.2,66.1,t)*on});put('far',{y:70});const by=8*sin(t*1.2),m=ss(62.8,63.8,t);put('miq',{s:1.05,y:by-30*(q>0?q:0),a:m*(1-ss(CUT+.35,CUT+1.5,t))});put('crowd',{y:20});
+ const v=ss(64,66,t);c.save();c.globalCompositeOperation='lighter';if(on>.01)for(let i=0;i<16;i++){const x=60+i*118;if(abs(x-960)<90)continue;for(let j=0;j<30*v;j++){const k=j/30,X=960+(x-960)*k,Y=430+by+420*k-sin(k*PI)*(110-20*sin(t+i))+(q>0?q*q*900*k:0);c.globalAlpha=cl(.8*on*(.6+.4*sin(t*5-k*12+i)));c.drawImage(GS.gold,X-12,Y-12,24,24)}}c.restore();
+ // véus que se abrem
+ for(let i=0;i<9;i++){const x=(i-4)*230,o=out(61.7,64.2,t),X=960+x+(x>0||i===4?1:-1)*o*1100,g=c.createLinearGradient(X-190,0,X+190,0);g.addColorStop(0,'rgba(20,14,32,0)');for(let j=1;j<8;j++)g.addColorStop(j/8,j%2?'rgba(58,44,86,.96)':'rgba(24,17,40,.96)');g.addColorStop(1,'rgba(20,14,32,0)');c.fillStyle=g;c.fillRect(X-190,0,380,1080)}
+ const w=ss(67.5,68.1,t);put('tarn',{s:1.02,py:985,y:70*(1-w)+85,a:w});if(q>-.03){glow(960,560,1500,'pale',(calm?.3:.95)*exp(-Math.max(0,q)*6));c.save();c.globalCompositeOperation='lighter';c.globalAlpha=exp(-Math.max(0,q)*3.4);c.fillStyle='#fff3d0';c.shadowColor='#ffd98a';c.shadowBlur=40;c.beginPath();c.moveTo(-50,800);c.bezierCurveTo(600,520,1300,480,1980,300);c.bezierCurveTo(1300,500,600,552,-50,800);c.fill();c.restore()}parts(t,40,6,'pale',[0,100,1920,900],0,-50,2,4,.7);label('MIQUELLA',960,185,t,63.6,67.4)},
+t=>{const k=u(69.9,79,t),z=1.12-.08*k,v=ss(73.2,75,t);sky('ash',1.05);glow(960,860,1000,'pale',.42*ss(70,74,t));put('dtree',{s:z,py:900});glow(960,740,320,'gold',.3*v);put('last',{s:z,py:940});parts(t,80,5,'ash',[0,-100,1920,1000],40,160,2,4,.45);parts(t,30,9,'gold',[780,640,1140,960],0,-160,2,5,v)}];
+// ---------- transições: clarão, íris, cortina de brasas, fusão ao preto
+const TR=[0,'flash','iris','flash','iris','slash','fade','iris','ember','fade'];
+function trans(t){for(let i=1;i<10;i++){const q=t-SC[i].at,w=.42;if(abs(q)>w)continue;const k=1-abs(q)/w,T=TR[i];
+ if(T==='flash'){c.fillStyle=`rgba(255,232,176,${(calm?.5:.95)*k*k})`;c.fillRect(0,0,1920,1080);glow(960,540,1300,'gold',k)}
+ if(T==='fade'){c.fillStyle=`rgba(6,4,8,${k})`;c.fillRect(0,0,1920,1080)}
+ if(T==='iris'){const r=1120*(1-k)**1.6;c.beginPath();c.rect(0,0,1920,1080);c.moveTo(960+r,520);c.arc(960,520,r,0,PI*2,true);c.closePath();c.fillStyle='#070509';c.fill();c.lineWidth=20;c.strokeStyle='#e9b44c';c.beginPath();c.arc(960,520,r+8,0,7);c.stroke();c.lineWidth=4;c.strokeStyle='#fff0cc';c.beginPath();c.arc(960,520,r+3,0,7);c.stroke()}
+ if(T==='slash'||T==='ember'){const p=(q+w)/(2*w),x=-2700+p*5000,g=c.createLinearGradient(x,0,x+2700,0),e=T==='ember'?'255,122,42':'214,32,47';g.addColorStop(0,'rgba(7,5,9,0)');g.addColorStop(.1,'#070509');g.addColorStop(.9,'#070509');g.addColorStop(.94,`rgba(${e},1)`);g.addColorStop(1,`rgba(${e},0)`);c.save();c.transform(1,0,-.35,1,190,0);c.fillStyle=g;c.fillRect(x,0,2700,1080);c.restore();parts(t*2,70,3,T==='ember'?'ember':'red',[x+2300,0,x+2800,1080],0,-60,3,8,1)}}}
+let vig;{const g=c.createRadialGradient(960,540,420,960,540,1180);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.62)');vig=g}
+let caps=true;
+function wrap(s){if(s.length<=54)return[s];const w=s.split(' ');let b=1,m=1e9;for(let i=1;i<w.length;i++){const d=abs(w.slice(0,i).join(' ').length-w.slice(i).join(' ').length+4);if(d<m)m=d,b=i}return[w.slice(0,b).join(' '),w.slice(b).join(' ')]}
+function render(t,poster){t=cl(t,0,END-.01);const i=SC.findLastIndex(s=>s.at<=t);c.setTransform(1600/1920,0,0,1600/1920,0,0);c.globalAlpha=1;c.fillStyle='#070509';c.fillRect(0,0,1920,1080);D[i](t);if(!poster)trans(t);c.fillStyle=vig;c.fillRect(0,0,1920,1080);if(poster)return;
+ const s=SC[i];
+ if(caps)for(const l of LINES){const v=ss(l[1]-.12,l[1]+.1,t)*(1-ss(l[2]+.05,l[2]+.25,t));if(v<=0)continue;c.save();c.globalAlpha=v;const g=c.createLinearGradient(0,790,0,1080);g.addColorStop(0,'rgba(5,3,7,0)');g.addColorStop(1,'rgba(5,3,7,.8)');c.fillStyle=g;c.fillRect(0,790,1920,290);const r=wrap(l[3]);c.font='700 56px "Cormorant Garamond", Georgia, serif';c.textAlign='center';c.shadowColor='#000';c.shadowBlur=16;c.fillStyle='#fff6e2';r.forEach((x,k)=>c.fillText(x,960,1010-(r.length-1-k)*62));c.restore()}
+ const e=ss(75.3,76,t);if(e>0){c.save();c.globalAlpha=e;c.fillStyle='rgba(6,4,8,.62)';c.fillRect(0,0,1920,1080);c.textAlign='center';c.fillStyle='#ffe6ac';c.font='900 82px Cinzel, Georgia, serif';c.fillText('Crônica das Terras Intermédias',960,520);c.font='600 40px "Cormorant Garamond", Georgia, serif';c.fillStyle='#f2e6cf';c.fillText('Inspirado no vídeo de Lore Sakuga. Obra de fã, não oficial.',960,600);c.restore()}
+ const f=Math.max(1-ss(0,.7,t),ss(END-.9,END-.1,t));if(f>0){c.fillStyle=`rgba(0,0,0,${f})`;c.fillRect(0,0,1920,1080)}}
+// ---------- controles; o relógio é o áudio
+const au=new Audio();au.preload='auto';let T=0,on=false,snd=false,last=0;
+$('tl').innerHTML=SC.map((s,i)=>`<button style="flex:${(s.to-s.at).toFixed(2)}" data-t="${s.at}" aria-label="Ir para a cena ${s.n}" title="${s.n}"><i><b></b></i></button>`).join('');
+const bs=[...document.querySelectorAll('#tl b')];
+const ui=()=>{$('clock').textContent=clk(T)+' / '+clk(END);SC.forEach((s,i)=>bs[i].style.transform=`scaleX(${u(s.at,s.to,T)})`);$('play').textContent=on?'Pausar':T>=END-.05?'Repetir':'Tocar'};
+function seek(t){T=cl(t,0,END);if(snd)au.currentTime=Math.min(T,au.duration-.05||T);$('big').hidden=true;render(T);ui()}
+function start(){if($('big').disabled||on)return;if(T>=END-.05)seek(0);$('big').hidden=true;on=true;last=performance.now();if(snd)au.play().catch(()=>{snd=false});ui();requestAnimationFrame(loop)}
+function stop(){on=false;au.pause();ui()}
+function loop(n){if(!on)return;T+=Math.min(.1,(n-last)/1000);last=n;if(snd&&!au.paused){const d=au.currentTime-T;T+=abs(d)>.25?d:d*.08}if(T>=END-.03){T=END;render(END-.9);stop();$('big').hidden=false;$('big').textContent='Ver de novo';return}render(T);ui();requestAnimationFrame(loop)}
+$('big').onclick=start;$('play').onclick=()=>on?stop():start();cv.onclick=()=>on?stop():start();
+$('tl').onclick=e=>{const b=e.target.closest('button');if(b&&!$('big').disabled)seek(+b.dataset.t+.01)};
+$('cc').onclick=e=>{caps=!caps;e.target.setAttribute('aria-pressed',caps);if(!on&&$('big').hidden)render(T)};
+$('mute').onclick=e=>{au.muted=!au.muted;e.target.setAttribute('aria-pressed',!au.muted)};
+$('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('box').requestFullscreen?.().catch(()=>{});
+document.addEventListener('keydown',e=>{if(e.target.closest('button,a,input')||$('big').disabled)return;if(e.key===' '){e.preventDefault();on?stop():start()}if(e.key==='ArrowRight')seek(T+3);if(e.key==='ArrowLeft')seek(T-3)});
+// ---------- carregamento
+const POST=[7.4,15.4,23.05,29.9,33.75,42.0,52.6,59.4,66.9,74.6];
+(async()=>{const ks=Object.keys(META);let n=0;const tick=()=>$('big').textContent=`Carregando ${Math.round(++n/(ks.length+1)*100)}%`;
+try{await Promise.all([...ks.map(k=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{IMG[k]=i;tick();ok()};i.onerror=()=>no(k);i.src='imagens/'+k+'.webp'})),fetch('som/trilha.mp3').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{au.src=URL.createObjectURL(b);snd=true;tick()}).catch(()=>{au.src='som/trilha.mp3';snd=true;tick()}),...['700 30px Cinzel','900 82px Cinzel','700 56px "Cormorant Garamond"','600 40px "Cormorant Garamond"'].map(f=>Promise.race([document.fonts.load(f).catch(()=>{}),new Promise(r=>setTimeout(r,4000))]))])}
+catch(k){$('big').textContent='Não carregou. Recarregue a página.';return}
+const th=[...document.querySelectorAll('.sc canvas')];for(let i=0;i<th.length;i++){render(POST[i],1);th[i].getContext('2d').drawImage(cv,0,0,640,360);await new Promise(r=>setTimeout(r))}
+render(17.9,1);$('big').disabled=false;$('big').textContent=snd?'Assistir com som':'Assistir'})();
+}
+</script></body></html>
